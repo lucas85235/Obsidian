@@ -4,39 +4,38 @@
     "type": "split",
     "children": [
       {
-        "id": "9021db6d68e46e0b",
+        "id": "baa2b896d7fb2c69",
         "type": "tabs",
         "children": [
           {
-            "id": "bf78c5909841c7e8",
+            "id": "f8f78a5513fcc222",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projetos/1. Sardinha Studios/Estúdio de Jogos.md",
+                "file": "Projetos/TOEFL/TOEFL Study Guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Estúdio de Jogos"
+              "title": "TOEFL Study Guide"
             }
           },
           {
-            "id": "e8b3aefd91f3df9a",
+            "id": "ae4d487db6ccc93c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projetos/Objetivos.md",
+                "file": "Projetos/General Objectives.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Objetivos"
+              "title": "General Objectives"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -56,10 +55,12 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de arquivos"
             }
           },
           {
@@ -196,16 +197,17 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 424.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-kanban:Create new board": false,
       "omnisearch:Omnisearch": false
@@ -213,49 +215,50 @@
   },
   "active": "a3f4418385e5ef82",
   "lastOpenFiles": [
-    "Projetos/2. Renda Onliine/Canal no Youtube.md",
-    "Projetos/2. Renda Onliine/Produção de conteúdo.md",
-    "Projetos/1. Sardinha Studios/Sardinha Studios.md",
-    "Projetos/1. Sardinha Studios/Estúdio de Jogos.md",
-    "Projetos/1. Sardinha Studios/Informações Internas/Time do Sardinha Studios.canvas",
-    "Projetos/1. Sardinha Studios/Informações Internas/Lista de Jogos do Estudio.md",
-    "Projetos/1. Sardinha Studios/Informações Internas/Consoles DevKit.md",
-    "Projetos/Objetivos.md",
-    "Projetos/1. Sardinha Studios/Captação de Recursos/Lei Rouanet.md",
-    "Projetos/2. Renda Onliine/Untitled",
-    "Projetos/1. Sardinha Studios/Captação de Recursos/Programa Prioritário.md",
-    "Projetos/1. Sardinha Studios/Informações Internas",
-    "Arquivos/Sardinha Studios Time/Rodrigo.jpg",
-    "Arquivos/Sardinha Studios Time",
+    "Projetos/Renda Onliine/Canal de GTA.md",
+    "Projetos/General Objectives.md",
+    "Projetos/TOEFL/TOEFL Study Guide.md",
+    "Projetos/Renda Onliine/Produção de conteúdo.md",
+    "Meditações/Welcome.md",
+    "Crypto/Defiverso/Guia do Predador/No caminho certo.md",
+    "Estudos Técnicos/Welcome.md",
+    "Projetos/Sardinha Studios/Studio Tips (WIP)/Estúdio de Jogos.md",
+    "Projetos/TOEFL",
+    "Projetos/Sardinha Studios/Sardinha Studios Index.md",
+    "Projetos/Sardinha Studios/Studio Tips (WIP)/Consoles DevKit.md",
+    "Projetos/Sardinha Studios/Studio Tips (WIP)/Captação de Recursos/Programa Prioritário.md",
+    "Projetos/Sardinha Studios/Studio Tips (WIP)",
+    "Projetos/Sardinha Studios/Sem título.md",
+    "Projetos/Sardinha Studios/Our Games/Lista de Jogos do Estudio.md",
+    "Projetos/Sardinha Studios/Studio Tips (WIP)/Captação de Recursos/Editais de Cultura.md",
+    "Projetos/Sardinha Studios/Informações Internas/Time do Sardinha Studios.canvas",
+    "Projetos/Sardinha Studios/Studio Tips (WIP)/Captação de Recursos/Lei Rouanet.md",
+    "Projetos/Financeiro/Finanças.md",
+    "Projetos/Financeiro",
     "Arquivos/Sardinha Studios Time/Lucas.jpg",
+    "Arquivos/Sardinha Studios Time/Jõao.jpg",
+    "Arquivos/Sardinha Studios Time/Hannah.jpg",
+    "Arquivos/Sardinha Studios Time/Rodrigo.jpg",
+    "Projetos/2. Renda Onliine/Untitled",
+    "Projetos/Sardinha Studios/Our Games",
+    "Arquivos/Sardinha Studios Time",
     "Arquivos/Sardinha Studios Time/Caio.jpg",
     "Arquivos",
-    "Arquivos/Sardinha Studios Time/Jõao.jpg",
     "Arquivos/Sardinha Studios Time/Kazu.jpg",
-    "Arquivos/Sardinha Studios Time/Hannah.jpg",
-    "Projetos/1. Sardinha Studios/Captação de Recursos/Editais de Cultura.md",
-    "Projetos/1. Sardinha Studios/Captação de Recursos",
+    "Projetos/Sardinha Studios/Studio Tips (WIP)/Captação de Recursos",
     "Projetos/Negócios/Untitled",
-    "Projetos/1. Sardinha Studios",
+    "Projetos/Sardinha Studios",
     "().md",
     "[[Projetos/Negócios/Consoles.md",
-    "[[Projetos/Negócios",
-    "[[Projetos",
     "[[.md",
-    "Meditações/Welcome.md",
-    "Estudos Técnicos/Welcome.md",
     "Projetos/Welcome.md",
-    "Projetos",
     "README.md",
     "Untitled.canvas",
     "2025-03-10.md",
     "Crypto/Defiverso/O Mapa/Módulo 6/A Primeira Conexão.md",
     "Crypto/Defiverso/O Mapa/Módulo 5/O Portal do DeFi.md",
     "Crypto/Defiverso/O Mapa/Módulo 4/A Chave do Sucesso.md",
-    "Crypto/Defiverso/Guia do Predador/No caminho certo.md",
     "Crypto/Defiverso/O Mapa/Módulo 1/Dentro da Blockchain.md",
-    "Crypto/Defiverso/O Mapa/Módulo 3/A Teoria dos Ciclos.md",
-    "Crypto/Defiverso/O Mapa/Módulo 4/Quando Vender.md",
     "Crypto/Defiverso/O Mapa/Módulo 4/Imagens/Pasted image 20241211121808.png",
     "Crypto/Defiverso/O Mapa/Módulo 4/Imagens/Pasted image 20241211121548.png",
     "Crypto/Defiverso/O Mapa/Módulo 4/Imagens/Pasted image 20241211120601.png",

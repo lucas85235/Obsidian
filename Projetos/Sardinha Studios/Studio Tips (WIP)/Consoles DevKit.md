@@ -1,0 +1,1 @@
+Fiz com IA um resumo de todo o processo junto com as informações que já sei de terceiros e dicas da para fazer um guia bem completo.

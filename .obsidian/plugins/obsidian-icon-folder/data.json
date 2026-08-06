@@ -6,10 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "LiImages",
-      "LiFiles",
-      "LiGamepad2",
-      "LiFolder"
+      "LiBookText",
+      "🌏",
+      "LiClipboardList",
+      "📇",
+      "LiList"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -33,15 +34,17 @@
     "debugMode": false,
     "useInternalPlugins": false
   },
-  "Crypto": "LiFolder",
-  "Estudos Técnicos": "LiFolder",
   "Meditações": "LiFolder",
   "Projetos": "LiFolder",
-  "Projetos/1. Sardinha Studios": "LiFolder",
-  "Projetos/1. Sardinha Studios/Captação de Recursos": "LiFolder",
   "Arquivos": "LiFiles",
-  "Arquivos/Sardinha Studios Time": "LiImages",
-  "Projetos/1. Sardinha Studios/Informações Internas": "LiFolder",
-  "Projetos/2. Renda Onliine": "LiFolder",
-  "Projetos/3. Negócios": "LiFolder"
+  "Projetos/Sardinha Studios": "🐟",
+  "Projetos/Renda Onliine": "💸",
+  "Projetos/Financeiro": "💰",
+  "Projetos/Sardinha Studios/Our Games": "LiGamepad2",
+  "Projetos/Sardinha Studios/Studio Tips (WIP)": "LiList",
+  "Projetos/Sardinha Studios/Studio Tips (WIP)/Captação de Recursos": "LiFolder",
+  "Projetos/Sardinha Studios/Sardinha Studios Index.md": "LiClipboardList",
+  "Projetos/General Objectives.md": "📗",
+  "Projetos/TOEFL": "🌏",
+  "Projetos/TOEFL/TOEFL Study Guide.md": "LiBookText"
 }
