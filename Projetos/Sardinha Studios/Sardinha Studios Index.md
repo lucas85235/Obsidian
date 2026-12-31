@@ -9,3 +9,7 @@ Devkits e consoles
 Cronograma de produção e lançamentos
 
 Expectativas de receitas
+
+### Memória
+
+[Memória do Estúdio](Memória%20do%20Estúdio/INDEX.md): lições que os agentes do Estúdio aprendem fazendo os jogos (o que funcionou, o que não funcionou, contornos).
